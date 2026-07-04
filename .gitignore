@@ -1,0 +1,6 @@
+/build/
+/link
+/linkd
+*.o
+*.d
+.DS_Store
